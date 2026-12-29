@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ReelsBlocker</string>
+    <string name="slogan">Recupere o controle\ndo seu tempo!</string>
+    <string name="continuar">Continuar</string>
+    <string name="bloqueio_desativado">Bloqueio de Reels:\nDESATIVADO</string>
+    <string name="bloqueio_ativado">Bloqueio de Reels:\nATIVADO</string>
+    <string name="alternar_bloqueio">Ativar ou desativar o bloqueio de Reels</string>
+    <string name="servico_descricao">Detecta a tela de Reels no Instagram e volta à tela anterior.</string>
+    <string name="aviso_titulo">Uso do serviço de acessibilidade</string>
+    <string name="aviso_texto">Para bloquear os Reels, o ReelsBlocker usa o serviço de acessibilidade do Android para ler a estrutura da tela do Instagram e identificar o visualizador de Reels. Ele também pode acionar o botão Voltar ou tocar na aba Início.\n\nEssa análise é feita no seu aparelho. O app não salva nem compartilha o conteúdo da tela.\n\nAo tocar em Aceito, você concorda e poderá ativar o serviço nas configurações.</string>
+    <string name="aceito">Aceito</string>
+    <string name="agora_nao">Agora não</string>
+</resources>
