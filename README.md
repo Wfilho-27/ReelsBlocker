@@ -29,7 +29,7 @@ Para instalar o ReelsBlocker, tem-se duas maneiras muito simples:
 
 1: Fazer a instalação via modo de depuração (recomendado)
 
-Ative o modo de desenvolvedor no celular (cada modelo de android tem uma forma diferente de ativar), com a depuração ligada conecte-se ao computador via Wi-Fi ou USB, em seguida baixe o ReelsBlocker.apk na aba Releases e, dentro da pasta que o arquivo foi baixado, rode no terminal:
+Ative o modo de desenvolvedor no celular (cada modelo de android tem uma forma diferente de ativar, descubra a sua com uma breve pesquisa no google), com o modo ligado, procure na aba **opções de desenvolvedor** e habilite o modo de depuração, depois conecte-se ao computador via Wi-Fi ou USB, e em seguida baixe no seu computador o ReelsBlocker.apk na aba Releases (a aba fica na coluna da direita aqui no GitHub) e, dentro da pasta que o arquivo foi baixado, abra o terminal e execute o seguinte comando:
 
 ```bash 
 adb install -r ReelsBlocker.apk
@@ -39,7 +39,7 @@ Desse modo, o aplicativo será instalado normalmente e não será preciso desati
 
 2: Fazer o download do ReelsBlocker.apk pelo celular.
 
-Para tal, acesse a aba de release com o celular e faça o download do apk disponibilizado, depois desative o play protect e realize a instalação (após a instalação pode ativar novamente), em sequência conceda as permissões de acessibilidade restrita requisitadas e pronto, o ReelsBlocker esta preparado para uso.
+Para tal, acesse a aba de release, localizada abaixo desse texto (role a pagina para baixo), com o celular e faça o download do apk mais atual disponibilizado, depois desative o play protect nas configurações do google play store e realize a instalação (após a instalação pode ativar novamente), em sequência conceda as permissões de acessibilidade restrita requisitadas e pronto, o ReelsBlocker esta preparado para uso.
 
 5 - Considerações finais.
 
